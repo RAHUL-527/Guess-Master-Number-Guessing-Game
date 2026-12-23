@@ -326,19 +326,19 @@ The database file `game_database.db` is automatically created when the applicati
 
 ### Welcome Screen
 
-![Welcome Screen](assets/login.png)
+![Welcome Screen](screenshots/login.png)
 
 ### Difficulty Selection
 
-![Difficulty Selection](assets/levels.png)
+![Difficulty Selection](screenshots/levels.png)
 
 ### Gameplay Interface
 
-![Gameplay Interface](assets/gameplaygame-screen.png)
+![Gameplay Interface](screenshots/game-screen.png)
 
 ### High Score Leaderboard
 
-![Leaderboard](assets/scoreboard.png)
+![Leaderboard](screenshots/scoreboard.png)
 
 </div>
 
